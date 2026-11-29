@@ -1,0 +1,4 @@
+interface:
+  display_name: "H3 提示词优化技能"
+  short_description: "将原始创意和参考素材整理成 MiniMax H3 的分镜与声画提示词"
+  default_prompt: "首次使用先展示中文资产与视频填写范本。之后把我的创意、已有提示词或成片问题整理成可直接粘贴的 MiniMax H3 提示词，并完成最终自检。"
